@@ -269,7 +269,7 @@ export const WorkspaceDetails: FC = observer(() => {
             </div>
 
             <div className="flex flex-col gap-1 ">
-              <h4 className="text-sm">Workspace URL</h4>
+              <h4 className="text-sm">Workspace url</h4>
               <Controller
                 control={control}
                 name="url"
@@ -296,7 +296,7 @@ export const WorkspaceDetails: FC = observer(() => {
           {isAdmin && (
             <div className="flex items-center justify-between py-2">
               <Button variant="primary" onClick={handleSubmit(onSubmit)} loading={isLoading}>
-                {isLoading ? "Updating..." : "Update Workspace"}
+                {isLoading ? "Updating..." : "Update workspace"}
               </Button>
             </div>
           )}

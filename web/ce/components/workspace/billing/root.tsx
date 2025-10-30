@@ -7,7 +7,7 @@ export const BillingRoot = () => (
   <section className="w-full overflow-y-auto">
     <div>
       <div className="flex  items-center border-b border-custom-border-100 pb-3.5">
-        <h3 className="text-xl font-medium">Billing and Plans</h3>
+        <h3 className="text-xl font-medium">Billing and plans</h3>
       </div>
     </div>
     <div className="py-6">
